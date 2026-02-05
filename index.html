@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Art & Craft World</title>
+    <style>
+        body{
+            margin:0;
+            font-family:cambria;
+          background-color :white;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            color:black ;
+
+        }
+h1{
+text-align: center;
+text-shadow: 2px 2px white;
+font-family: Lucida Calligraphy;
+padding:15px;
+margin:0;
+
+background:lightgrey;
+color: black;
+}
+        header{
+            background-color :lightgrey;
+            background-repeat: no-repeat;
+             background-size:100%;'
+            color:black;
+            text-align:center;
+            padding:5px;
+	    border : 2px solid lightgrey ;
+        }
+        nav{
+            background-color: black;
+            text-align:center;
+            padding:10px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:15px;
+            font-size:18px;
+            font-weight:bold;
+        }
+
+.products{
+    padding:40px 20px;
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+    gap:25px;
+    background-color :#fefefe;
+}
+.product{
+    background:white;
+    border-radius:10px;
+    padding:15px;
+    text-align:center;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:transform 0.3s, box-shadow 0.3s;
+}
+.product:hover{
+    transform:translateY(-10px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+.product img{width:100%;height:180px;object-fit:contain;border-radius:6px}
+.product h3{margin:10px 0;font-size:18px}
+.product p.price{color:#FF6F61;font-weight:bold;font-size:16px}
+.product p.caption{font-size:14px;color:#555;margin:5px 0}
+.card button{
+    padding:10px 15px;
+    border:none;
+    background:#FF6F61;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+    margin-top:10px;
+}
+.card button:hover{background:#ff9078}
+
+        section{
+            padding:30px;
+        }
+
+        .about{
+            background-color:lightgrey ;
+            border-radius:10px;
+            padding:20px;
+            margin:20px;
+        }
+
+        .image h2{
+            text-align:center;
+            background-color: lightgrey;
+            padding:10px;
+            border-radius:10px;
+        }
+
+        .gallery{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:space-around;
+        }
+
+        .card{
+            background-color:lavender;
+            width:300px;
+            margin:20px;
+            border-radius:10px;
+            box-shadow:0 0 10px gray;
+            text-align:center;
+            padding:15px;
+        }
+
+        .card img{
+            width:100%;
+            height:200px;
+            border-radius:10px;
+        }
+
+        .card h3{
+            color:sienna;
+        }
+
+        footer{
+            background-color: lightgrey;
+            color:black;
+            text-align:center;
+            padding:15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Art & Craft World </h1>
+    <p>Creative handmade art and craft collection</p>
+</header>
+
+<nav>
+    <a href="art and craft.html">Home</a>
+   <a href="A2.html">About</a>
+    <a href="a3.html">Gallery</a>
+    <a href="a4.html">Contact</a>
+</nav>
+
+<section class="about">
+    <h2>About Our Website</h2>
+    <p>
+        Art & Craft World is a creative platform that showcases beautiful handmade art and craft items.
+        This website promotes creativity, imagination, and traditional crafting skills.
+        Here you can explore different forms of art like painting, paper crafts, pottery, and handmade decorations.
+    </p>
+</section>
+
+<section class="image">
+    <h2>Our Art & Craft Items</h2>
+
+    <div class="gallery">
+
+        <div class="card">
+            <img src="img6.jpg" alt="Painting">
+            <h3>Handmade Painting</h3>
+<button>Add to Cart</button>
+            <p>
+                Beautiful hand-painted artwork made using acrylic colors.
+                Perfect for home decoration and gifting.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="download2.jpg" alt="Paper Craft">
+            <h3>Paper Craft</h3>
+<button>Add to Cart</button>
+
+            <p>
+                Creative paper craft designs made with colorful papers.
+                Ideal for school projects and decorations.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="img.9.jpg" alt="Lippan Art">
+            <h3>Lippan Art</h3>
+<button>Add to Cart</button>
+
+            <p>
+                Traditional Lippan art made using clay and mirrors.
+                Perfect for wall decoration.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="img10.jpg" alt="DIY Materials">
+            <h3>Bottle Art</h3>
+<button>Add to Cart</button>
+
+            <p>
+               Upcycling Acrylic Bottle Art Shimmer Jellyfish Painted from Creek Clean Ups
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>Art & Craft World © 2026 | Creativity Begins Here</p>
+</footer>
+
+</body>
+</html>
